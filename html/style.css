@@ -1,0 +1,233 @@
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    }
+
+    body{
+    background-image: url("image/file_0000000037148243a35d9c421dd6f241.jpg");
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.j1{
+    color: goldenrod;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 250px;
+    padding: 10px 20px 0px 50px;
+}
+ .j2{
+    color: rgb(245, 245, 245);
+    margin: 50px;
+    padding: 10px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+ .j3{
+   color: rgb(245, 245, 245);
+    margin-left: 100px;
+    padding: 10px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+.j4{
+    color: rgb(245, 245, 245);
+    margin-left: 100px;
+    padding: 10px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+.j5{
+  color: rgb(245, 245, 245);
+    margin-left: 400px;
+    padding: 10px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+ .j6{
+   color: rgb(245, 245, 245);
+    margin-left: 150px;
+    padding: 10px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+.j7{
+    width: 200px;
+    margin-left: 550px;
+}
+.j8{
+  width: 100px;
+    margin-left: 600px  
+}
+.j9{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 11px 0px;
+    width: 100px;
+    box-sizing: content-box;
+    background: #041c42;
+    background-size: 20%;
+    position: static;
+    top: 0;
+    z-index: 1000;
+}
+.j10{
+    color: gold;
+    font-size: 25px;
+    font-weight: bold;
+}
+.j11{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.j11 li a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+.j11 li a:hover{
+    color: gold;
+}
+
+@media (max-width:600px) {
+   .j9{
+    flex-direction: column;
+    gap: 15px;
+   } 
+   .j11{
+    flex-wrap:wrap;
+    justify-content: center;
+    gap: 15px;
+   }
+   .j11 li a{
+    font-size: 14px;
+   }
+}
+.j9{
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 12px 20px;
+}
+
+.j10{
+    white-space: nowrap;
+    font-size: 22px;
+}
+
+.j11{
+    gap: 18px;
+    flex-wrap: 22px;
+}
+
+.j11 li a{
+    white-space: nowrap;
+    font-size: 14px;
+}
+ 
+html.body{
+    max-width: 100%;
+    overflow: hidden;
+}
+
+section{
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+section p{
+    width: 90%;
+    max-width: 900%;
+    margin: 30px auto;
+    box-sizing: border-box;
+    overflow: hidden;
+    line-height: 1.6;
+    font-size: 8px;
+}
+
+.j12{
+    margin-left: 500px;
+}
+.j13{
+    color:rgb(245, 245, 245);
+    margin-left: 100px;
+}
+.j14{
+  color:rgb(245, 245, 245);
+    margin-left: 250px;  
+}
+.j15 {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 46, 0);
+    margin-top: 30px;
+}
+.j16{
+    margin-left: 40px ;
+}
+.j17{
+    margin-left: 16px ;
+}
+.j18{
+    margin-left: 30px ;
+}
+.j19{
+    margin-left: 40px ;
+}
+.j20{
+    margin-left: 16px ;
+}
+.j21{
+    margin-left: 30px ;
+}
+.j22{
+    margin-left: 50px ;
+}
+.j23{
+    margin-left: 150px ;
+}
+.j24{
+    margin-left: 150px ;
+}
+.j25{
+    margin-left: 70px ;
+}
+.j26{
+    margin-left: 650px;
+    color: aquamarine;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+.container{
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+ /* Put this at the bottom of your CSS file for phones */
+@media (max-width: 768px) {
+  /* Change these to match your actual HTML class names */
+  .your-container-name {
+    width: 100%;
+    flex-direction: column; /* Stacks side-by-side items vertically on phones */
+  }
+}
